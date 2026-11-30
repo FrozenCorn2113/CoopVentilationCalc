@@ -45,18 +45,33 @@ export function Calculator({
   // The post-result product panel takes 93% of this site's affiliate clicks and
   // has no denominator: pageviews are not submissions, so nothing could say
   // whether a change moved the panel's rate or just its traffic. One event fixes
-  // that for the next read.
+  // that for the next read. The same payload goes to GA4. Built before the
+  // PostHog guard so GA4 still fires when PostHog is blocked, slow, or not
+  // loaded — same split as affiliate_click.
   function reportSubmit(inputs: Inputs) {
+    const properties =
+      typeof window === 'undefined'
+        ? undefined
+        : {
+            flock_size: inputs.flockSize,
+            climate_zone: inputs.climateZone,
+            floor_sq_ft: inputs.floorSqFt,
+            page_path: window.location.pathname,
+            internal: isInternalTraffic(),
+          }
+
+    try {
+      if (typeof window !== 'undefined' && properties) {
+        window.gtag?.('event', 'calculator_submit', properties)
+      }
+    } catch {
+      // Analytics must never cost a result.
+    }
+
     try {
       const ph = (window as unknown as { posthog?: PosthogLike }).posthog
-      if (!ph || typeof ph.capture !== 'function') return
-      ph.capture('calculator_submit', {
-        flock_size: inputs.flockSize,
-        climate_zone: inputs.climateZone,
-        floor_sq_ft: inputs.floorSqFt,
-        page_path: window.location.pathname,
-        internal: isInternalTraffic(),
-      })
+      if (!ph || typeof ph.capture !== 'function' || !properties) return
+      ph.capture('calculator_submit', properties)
     } catch {
       // Analytics must never cost a result.
     }
