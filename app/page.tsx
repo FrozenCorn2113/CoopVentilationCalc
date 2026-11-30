@@ -162,21 +162,25 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* HERO — H1 stands alone, calculator visible right column on desktop */}
-      <section className="mx-auto max-w-[1320px] px-5 sm:px-12 pt-8 pb-16 grid gap-12 lg:grid-cols-[1.2fr_1fr] items-start">
-        <div>
-          <h1 className="font-display text-[28px] sm:text-[44px] md:text-[60px] lg:text-[72px] xl:text-[92px] leading-[1.02] sm:leading-[1] tracking-[-0.02em] text-[var(--color-ink)]">
-            How much air does <em className="font-display italic text-[var(--color-accent-deep)]">your coop</em> actually need?
-          </h1>
-          <p className="mt-3 font-script text-2xl sm:text-3xl text-[var(--color-accent)]" style={{transform:'rotate(-2deg)', display:'inline-block'}}>
-            in plain numbers ↓
-          </p>
-          <p className="mt-6 max-w-xl text-lg leading-[1.55] text-[var(--color-ink-soft)] border-t border-[var(--color-line)] pt-5">
-            <strong className="text-[var(--color-ink)] font-semibold">A free chicken coop ventilation calculator for backyard keepers.</strong>{' '}
-            Tell it your flock size and your climate. Get the airflow target, the vent area, and the inlet and outlet split that fit. Built on this site's model, not forum hearsay.
-          </p>
+      {/* HERO — H1 stays first. On small screens the calculator (and the checklist
+          form under it) comes before the stat boxes and the photo. On lg+ the
+          calculator leads the right column and the photo sits beneath it. */}
+      <section className="mx-auto max-w-[1320px] px-5 sm:px-12 pt-8 pb-16 grid grid-cols-1 gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-12 items-start">
+        <div className="contents lg:flex lg:flex-col lg:gap-9">
+          <div>
+            <h1 className="font-display text-[28px] sm:text-[44px] md:text-[60px] lg:text-[72px] xl:text-[92px] leading-[1.02] sm:leading-[1] tracking-[-0.02em] text-[var(--color-ink)]">
+              How much air does <em className="font-display italic text-[var(--color-accent-deep)]">your coop</em> actually need?
+            </h1>
+            <p className="mt-3 font-script text-2xl sm:text-3xl text-[var(--color-accent)]" style={{transform:'rotate(-2deg)', display:'inline-block'}}>
+              in plain numbers ↓
+            </p>
+            <p className="mt-6 max-w-xl text-lg leading-[1.55] text-[var(--color-ink-soft)] border-t border-[var(--color-line)] pt-5">
+              <strong className="text-[var(--color-ink)] font-semibold">A free chicken coop ventilation calculator for backyard keepers.</strong>{' '}
+              Tell it your flock size and your climate. Get the airflow target, the vent area, and the inlet and outlet split that fit. Built on this site's model, not forum hearsay.
+            </p>
+          </div>
 
-          <div className="mt-9 grid grid-cols-1 sm:grid-cols-3 border-y-2 border-[var(--color-ink)]">
+          <div className="order-3 grid grid-cols-1 sm:grid-cols-3 border-y-2 border-[var(--color-ink)] lg:order-none">
             {STATS.slice(0, 3).map((s, i) => (
               <div key={i} className={`p-5 ${i < 2 ? 'sm:border-r border-[var(--color-line)] border-b sm:border-b-0' : ''}`}>
                 <p className="font-display text-5xl leading-none text-[var(--color-ink)]">
@@ -188,9 +192,28 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-6">
+        <div className="contents lg:flex lg:flex-col lg:gap-6">
+          <div className="order-2 flex flex-col gap-6 lg:order-none">
+            <div id="calculator">
+              <Calculator showRelated={true} />
+            </div>
+
+            {/* secondary inline email capture — printable PDF checklist lead magnet */}
+            <div className="border-2 border-[var(--color-ink)] bg-[var(--color-paper)] p-5">
+              <p className="font-display text-xl leading-tight">
+                Or grab the printable ventilation checklist (PDF).
+              </p>
+              <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
+                One-page PDF guide with vent area targets for four common coop sizes. We email it instantly.
+              </p>
+              <div className="mt-3">
+                <EmailCapture />
+              </div>
+            </div>
+          </div>
+
           {heroImg && (
-            <figure className="relative overflow-hidden poster-card" style={{ height: 280, padding: 0 }}>
+            <figure className="order-4 relative h-[280px] overflow-hidden poster-card p-0 lg:order-none lg:h-[220px]">
               <Image
                 src={heroImg.localPath}
                 alt={heroImg.alt}
@@ -215,23 +238,6 @@ export default function HomePage() {
               </figcaption>
             </figure>
           )}
-
-          <div id="calculator">
-            <Calculator showRelated={true} />
-          </div>
-
-          {/* secondary inline email capture — printable PDF checklist lead magnet */}
-          <div className="border-2 border-[var(--color-ink)] bg-[var(--color-paper)] p-5">
-            <p className="font-display text-xl leading-tight">
-              Or grab the printable ventilation checklist (PDF).
-            </p>
-            <p className="mt-2 text-sm text-[var(--color-ink-soft)]">
-              One-page PDF guide with vent area targets for four common coop sizes. We email it instantly.
-            </p>
-            <div className="mt-3">
-              <EmailCapture />
-            </div>
-          </div>
         </div>
       </section>
 
