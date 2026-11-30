@@ -451,7 +451,7 @@ Crouch to roost height and breathe. Any eye irritation means ammonia is already 
     description:
       'A droppings board sits under the roost bar to catch overnight waste before it mixes with floor bedding. Here is how to install one, what to put on it, and how often to clean it to keep ammonia low.',
     publishedAt: '2026-06-11',
-    dateModified: '2026-11-25',
+    dateModified: '2026-12-01',
     h1: 'Dropping Board for Chickens: Size, Height & Setup Guide',
     body: `**A dropping board is a shelf or tray fixed under the roost that catches the manure your hens drop overnight, so you can scrape it out instead of letting it soak into the bedding. Set it far enough below the bars that you can scrape it with the birds' perches in place (an old Illinois guide suggested about 6 inches of clearance), make it cover the whole area under every bar, give it a smooth surface you can scrape, and clean it at least once a week, sooner if you can smell ammonia.**
 
