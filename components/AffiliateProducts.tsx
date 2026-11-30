@@ -54,13 +54,13 @@ export function AffiliateProducts({
               <div className="flex-1 min-w-0">
                 <p className="text-base text-ink font-medium leading-snug">{p.title}</p>
                 <p className="mt-1 text-sm text-charcoal leading-relaxed">{p.why}</p>
-                <div className="mt-2 flex items-center gap-4 text-sm">
+                <div className="mt-3 flex flex-col gap-3 text-sm sm:flex-row sm:items-center sm:justify-between">
                   <span className="text-stone">{p.price_range}</span>
                   <AffiliateLink
                     asin={p.asin}
                     title={p.title}
                     surface={surface}
-                    className="text-ink underline decoration-hairline underline-offset-4 hover:decoration-ink"
+                    className="inline-flex min-h-11 w-full items-center justify-center bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground no-underline transition-colors hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:w-auto sm:min-w-48"
                   >
                     View on Amazon →
                   </AffiliateLink>
