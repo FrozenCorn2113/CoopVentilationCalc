@@ -5,7 +5,7 @@ import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { getBlogPost, allBlogPosts } from '@/lib/blog-posts'
 import { pageTitle, clampDescription, stripDuplicateTitleHeading } from '@/lib/site'
-import { AffiliateProducts } from '@/components/AffiliateProducts'
+import { Calculator } from '@/components/Calculator'
 import { EmailCapture } from '@/components/EmailCapture'
 import { articleNode, breadcrumbNode, faqPageNode, absoluteImageUrl, organizationNode, websiteNode, SITE_ORIGIN } from '@/lib/schema'
 import { relatedSlugsFor } from '@/lib/related-guides'
@@ -134,6 +134,18 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             By Coop Ventilation Calculator · Updated {publishedLabel}
           </p>
         )}
+        {/* After the dek/byline and before the body, so this sits above the
+            post's first H2. id="calculator" is only on Calculator's root.
+            Post-result products replace the generic hardware list. */}
+        <div className="mt-10 border-2 border-[var(--color-ink)] bg-[var(--color-paper-2)] px-4 py-6 sm:px-6">
+          <h2
+            id="size-your-coops-ventilation"
+            className="font-display text-2xl leading-tight tracking-[-0.02em] text-[var(--color-ink)] sm:text-3xl"
+          >
+            Size your coop&apos;s ventilation
+          </h2>
+          <Calculator showRelated={true} className="mt-5" />
+        </div>
         <div className="mt-10 prose-styled space-y-5 text-[17px] leading-[1.65] text-[var(--color-ink)] [&_h2]:font-display [&_h2]:text-2xl [&_h2]:sm:text-3xl [&_h2]:mt-10 [&_h2]:mb-3 [&_h3]:font-display [&_h3]:text-xl [&_h3]:mt-8 [&_h3]:mb-2 [&_a]:text-[var(--color-accent)] [&_a]:underline [&_strong]:text-[var(--color-ink)] [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-1 [&_code]:bg-[var(--color-paper-warm)] [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-[15px] [&_blockquote]:border-l-4 [&_blockquote]:border-[var(--color-accent)] [&_blockquote]:pl-4 [&_blockquote]:italic [&_th]:border-b-2 [&_th]:border-[var(--color-ink)] [&_th]:px-3 [&_th]:py-2 [&_th]:text-left [&_th]:font-semibold [&_td]:border-b [&_td]:border-[var(--color-line)] [&_td]:px-3 [&_td]:py-2 [&_td]:align-top">
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
@@ -193,14 +205,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </ul>
         </section>
       )}
-
-      <section className="mt-16 border-t-2 border-[var(--color-ink)] pt-10">
-        <h2 className="font-display text-2xl mb-5">Hardware that fits this guide</h2>
-        {/* showHeading={false}, not heading="": the latter still rendered an
-            empty <h2></h2>, which opens a null-titled section for passage
-            chunkers and is a straight accessibility failure. */}
-        <AffiliateProducts max={3} showHeading={false} />
-      </section>
 
       <section className="mt-16 poster-card p-7">
         <h2 className="font-display text-2xl mb-2">Get the next guide when it lands</h2>
