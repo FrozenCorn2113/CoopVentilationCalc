@@ -9,9 +9,11 @@ import type { CalculatorInputs as Inputs } from '@/lib/formulas'
 export function RelatedProducts({
   inputs,
   max = 3,
+  id,
 }: {
   inputs: Inputs
   max?: number
+  id?: string
 }) {
   const flockNote = typeof inputs.flockSize === 'number' && inputs.flockSize > 0
     ? `${inputs.flockSize} birds`
@@ -28,6 +30,7 @@ export function RelatedProducts({
       max={max}
       heading={heading}
       surface="related-products"
+      id={id}
     />
   )
 }

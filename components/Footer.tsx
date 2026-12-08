@@ -24,7 +24,7 @@ export function Footer() {
           </div>
           <div>
             <p className="text-xs uppercase tracking-[0.15em] opacity-70 mb-3">Read</p>
-            <ul className="space-y-2 text-sm">
+            <ul className="text-sm [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">
               <li><Link href="/#calculator" className="hover:text-[var(--color-accent)]">Calculator</Link></li>
               <li><Link href="/#how-it-works" className="hover:text-[var(--color-accent)]">How it works</Link></li>
               <li><Link href="/#faq" className="hover:text-[var(--color-accent)]">FAQ</Link></li>
@@ -33,7 +33,7 @@ export function Footer() {
           </div>
           <div>
             <p className="text-xs uppercase tracking-[0.15em] opacity-70 mb-3">Company</p>
-            <ul className="space-y-2 text-sm">
+            <ul className="text-sm [&_a]:inline-flex [&_a]:min-h-11 [&_a]:min-w-11 [&_a]:items-center">
               <li><Link href="/about" className="hover:text-[var(--color-accent)]">About</Link></li>
               <li><Link href="/contact" className="hover:text-[var(--color-accent)]">Contact</Link></li>
               <li><Link href="/privacy" className="hover:text-[var(--color-accent)]">Privacy &amp; disclosure</Link></li>
@@ -49,7 +49,7 @@ export function Footer() {
             </p>
           </div>
         </div>
-        <div className="mt-10 pt-6 border-t border-[var(--color-paper)]/20 flex flex-col sm:flex-row justify-between gap-3 text-xs opacity-70">
+        <div className="mt-10 pt-6 border-t border-[var(--color-paper)]/20 flex flex-col sm:flex-row justify-between gap-3 text-sm opacity-70">
           <p>© {year} {company.name}. Free to use.</p>
           <p>Issue №1 · Ventilation · {year}</p>
         </div>

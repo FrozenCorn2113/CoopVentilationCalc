@@ -60,6 +60,25 @@ body::before {
   mix-blend-mode: multiply;
 }
 body > * { position: relative; z-index: 1; }
+/* The rule above also outranks the header's Tailwind `sticky z-30` (unlayered
+   CSS beats utilities), so the header scrolls away with the page. That is the
+   live behaviour and leaves phones more reading room; this only lifts the
+   header above the page so its phone menu panel is not painted over. */
+body > header { z-index: 30; }
+
+/* In-page anchors (nav links, the result jump link) land with a little air
+   above them instead of flush against the top edge. */
+[id] { scroll-margin-top: 1rem; }
+
+/* Scroll shadows for wide tables: a soft edge shows on whichever side still
+   has columns off screen, and disappears once scrolled to that end. */
+.table-scroll {
+  background:
+    linear-gradient(to right, var(--color-paper) 30%, rgb(242 232 210 / 0)) left center / 2rem 100% no-repeat local,
+    linear-gradient(to left, var(--color-paper) 30%, rgb(242 232 210 / 0)) right center / 2rem 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%, rgb(26 27 23 / 0.2), transparent) left center / 0.75rem 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%, rgb(26 27 23 / 0.2), transparent) right center / 0.75rem 100% no-repeat scroll;
+}
 
 .font-display { font-family: var(--font-display); }
 .font-script  { font-family: var(--font-script); }

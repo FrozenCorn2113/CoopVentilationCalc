@@ -21,6 +21,7 @@ export function AffiliateProducts({
   heading = 'Products that match this setup',
   showHeading = true,
   surface = 'affiliate-products',
+  id,
 }: {
   flock?: number
   climate?: string
@@ -30,6 +31,8 @@ export function AffiliateProducts({
   showHeading?: boolean
   /** Reported on affiliate_click so the two blocks are countable apart. */
   surface?: string
+  /** Anchor target, e.g. for the jump link under a calculator result. */
+  id?: string
 }) {
   // `cohort` is the operator-facing name (used in MDX blog content); maps to
   // the category filter under the hood. Scribe writes `<AffiliateProducts cohort="ventilation-fans" />`
@@ -38,12 +41,12 @@ export function AffiliateProducts({
   if (picks.length === 0) return null
 
   return (
-    <section className="my-12">
+    <section id={id} className="my-12">
       {showHeading && (
         <h2 className="font-display text-2xl font-medium text-ink mb-6">{heading}</h2>
       )}
       {/* FTC: disclosure sits next to the links, not only in the footer. */}
-      <p className="text-xs text-[var(--color-ink-soft)] mb-4">
+      <p className="text-sm text-[var(--color-ink-soft)] mb-4">
         Affiliate links: we may earn a commission if you buy, at no cost to you.{' '}
         <Link href="/privacy#affiliate-disclosure" className="underline">Disclosure</Link>
       </p>
@@ -55,7 +58,7 @@ export function AffiliateProducts({
                 <p className="text-base text-ink font-medium leading-snug">{p.title}</p>
                 <p className="mt-1 text-sm text-charcoal leading-relaxed">{p.why}</p>
                 <div className="mt-3 flex flex-col gap-3 text-sm sm:flex-row sm:items-center sm:justify-between">
-                  <span className="text-stone">{p.price_range}</span>
+                  <span className="text-[var(--color-ink-soft)]">{p.price_range}</span>
                   <AffiliateLink
                     asin={p.asin}
                     title={p.title}

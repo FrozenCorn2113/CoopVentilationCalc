@@ -70,6 +70,9 @@ const caveat = localFont({
   ],
   variable: '--font-script-loaded',
   display: 'swap',
+  // Decorative accent only (the "in plain numbers" note, "vol. 1"). Two
+  // 50 KB files were preloaded ahead of the text the first paint needs.
+  preload: false,
   adjustFontFallback: 'Arial',
 })
 
