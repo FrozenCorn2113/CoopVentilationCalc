@@ -154,8 +154,8 @@ export default function HomePage() {
       <FaqJsonLd faqs={faqsForHomepage} />
 
       {/* MASTHEAD STRIP — publication metadata, NOT an eyebrow */}
-      <section className="mx-auto max-w-[1320px] px-5 sm:px-12 pt-10 sm:pt-14 pb-5 border-b border-[var(--color-line)]">
-        <div className="flex flex-wrap justify-between gap-4 text-[11px] sm:text-[12px] font-semibold uppercase tracking-[0.15em] text-[var(--color-ink-soft)]">
+      <section className="mx-auto max-w-[1320px] px-5 sm:px-12 pt-5 sm:pt-14 pb-4 sm:pb-5 border-b border-[var(--color-line)]">
+        <div className="flex flex-wrap justify-between gap-x-4 gap-y-1.5 sm:gap-4 text-xs font-semibold uppercase tracking-[0.15em] text-[var(--color-ink-soft)]">
           <span>The backyard flock-keeper&apos;s reference</span>
           <span className="text-[var(--color-accent-deep)]">Issue №1 · Ventilation · 2026</span>
           <span>Free · sourced · no email required</span>
@@ -165,7 +165,7 @@ export default function HomePage() {
       {/* HERO — H1 stays first. On small screens the calculator (and the checklist
           form under it) comes before the stat boxes and the photo. On lg+ the
           calculator leads the right column and the photo sits beneath it. */}
-      <section className="mx-auto max-w-[1320px] px-5 sm:px-12 pt-8 pb-16 grid grid-cols-1 gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-12 items-start">
+      <section className="mx-auto max-w-[1320px] px-5 sm:px-12 pt-6 sm:pt-8 pb-16 grid grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-12 items-start">
         <div className="contents lg:flex lg:flex-col lg:gap-9">
           <div>
             <h1 className="font-display text-[28px] sm:text-[44px] md:text-[60px] lg:text-[72px] xl:text-[92px] leading-[1.02] sm:leading-[1] tracking-[-0.02em] text-[var(--color-ink)]">
@@ -174,7 +174,7 @@ export default function HomePage() {
             <p className="mt-3 font-script text-2xl sm:text-3xl text-[var(--color-accent)]" style={{transform:'rotate(-2deg)', display:'inline-block'}}>
               in plain numbers ↓
             </p>
-            <p className="mt-6 max-w-xl text-lg leading-[1.55] text-[var(--color-ink-soft)] border-t border-[var(--color-line)] pt-5">
+            <p className="mt-5 sm:mt-6 max-w-xl text-lg leading-[1.55] text-[var(--color-ink-soft)] border-t border-[var(--color-line)] pt-4 sm:pt-5">
               <strong className="text-[var(--color-ink)] font-semibold">A free chicken coop ventilation calculator for backyard keepers.</strong>{' '}
               Tell it your flock size and your climate. Get the airflow target, the vent area, and the inlet and outlet split that fit. Built on this site's model, not forum hearsay.
             </p>
@@ -186,7 +186,7 @@ export default function HomePage() {
                 <p className="font-display text-5xl leading-none text-[var(--color-ink)]">
                   {s.num}<small className="text-lg text-[var(--color-accent-deep)] ml-1 font-display">{s.unit}</small>
                 </p>
-                <p className="mt-2 text-xs leading-[1.4] text-[var(--color-ink-soft)]">{s.label}</p>
+                <p className="mt-2 text-sm leading-[1.45] text-[var(--color-ink-soft)]">{s.label}</p>
               </div>
             ))}
           </div>
@@ -194,9 +194,9 @@ export default function HomePage() {
 
         <div className="contents lg:flex lg:flex-col lg:gap-6">
           <div className="order-2 flex flex-col gap-6 lg:order-none">
-            <div id="calculator">
-              <Calculator showRelated={true} />
-            </div>
+            {/* Calculator's own root carries id="calculator"; a wrapper with the
+                same id made it a duplicate. */}
+            <Calculator showRelated={true} />
 
             {/* secondary inline email capture — printable PDF checklist lead magnet */}
             <div className="border-2 border-[var(--color-ink)] bg-[var(--color-paper)] p-5">
@@ -219,7 +219,10 @@ export default function HomePage() {
                 alt={heroImg.alt}
                 width={heroImg.width}
                 height={heroImg.height}
-                priority
+                // Below the fold at every width (under the calculator), so no
+                // preload: it was a 120 KB, 3840w fetch competing with the fonts
+                // the first paint needs.
+                sizes="(min-width: 1024px) 40vw, 100vw"
                 className="w-full h-full object-cover"
                 style={{ filter: 'contrast(1.05) saturate(0.95)' }}
               />
@@ -303,17 +306,17 @@ export default function HomePage() {
             {sources.map((src, i) => (
               <div
                 key={src.url}
-                className="grid grid-cols-[auto_1fr] gap-5 items-baseline py-4 border-b border-dashed border-[var(--color-paper)]/25"
+                className="grid grid-cols-[auto_1fr] gap-5 items-baseline py-1 border-b border-dashed border-[var(--color-paper)]/25"
               >
                 <span className="font-display text-2xl text-[var(--color-accent)]">{String(i + 1).padStart(2, '0')}</span>
                 <div className="text-[14px] leading-[1.5]">
-                  <a href={src.url} target="_blank" rel="noopener" className="font-semibold hover:text-[var(--color-accent)]">
+                  <a href={src.url} target="_blank" rel="noopener" className="block py-3 font-semibold hover:text-[var(--color-accent)]">
                     {src.label}
                   </a>
                 </div>
               </div>
             ))}
-            <p className="mt-5 text-xs uppercase tracking-[0.12em] opacity-60">Last reviewed {lastReviewed}</p>
+            <p className="mt-5 text-sm uppercase tracking-[0.12em] opacity-60">Last reviewed {lastReviewed}</p>
           </div>
         </div>
       </section>
@@ -352,14 +355,14 @@ export default function HomePage() {
             </h2>
             <Link
               href="/blog"
-              className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-ink)] border-b-2 border-[var(--color-ink)] hover:border-[var(--color-accent)] hover:text-[var(--color-accent-deep)] pb-0.5"
+              className="inline-flex min-h-11 items-center text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-ink)] underline decoration-2 underline-offset-4 decoration-[var(--color-ink)] hover:decoration-[var(--color-accent)] hover:text-[var(--color-accent-deep)]"
             >
               All guides →
             </Link>
           </div>
 
           {/* literal-href quick-pick row — also satisfies SEO internal-link spec */}
-          <div className="mb-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-[var(--color-ink-soft)]">
+          <div className="mb-8 flex flex-wrap items-center gap-x-6 text-sm text-[var(--color-ink-soft)] [&>a]:inline-flex [&>a]:min-h-11 [&>a]:items-center">
             <span className="font-semibold uppercase tracking-[0.1em] text-xs">Start here:</span>
             <Link href="/blog/chicken-coop-ventilation-requirements" className="underline decoration-[var(--color-line)] underline-offset-4 hover:text-[var(--color-accent-deep)]">Coop ventilation requirements</Link>
             <Link href="/blog/coop-size-calculator" className="underline decoration-[var(--color-line)] underline-offset-4 hover:text-[var(--color-accent-deep)]">What size coop you need</Link>
@@ -416,7 +419,7 @@ export default function HomePage() {
               free, no spam ↓
             </p>
             <EmailCapture />
-            <p className="mt-3 text-xs text-[var(--color-ink-soft)]">
+            <p className="mt-3 text-sm text-[var(--color-ink-soft)]">
               We send the checklist immediately and roughly one short note a month after. Unsubscribe in one click.
             </p>
           </div>

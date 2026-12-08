@@ -61,7 +61,8 @@ export function EmailCapture() {
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         placeholder="you@email.com"
-        className="flex-1"
+        aria-label="Email address"
+        className="sm:flex-1"
       />
       <Button type="submit" disabled={state === 'submitting'}>
         {state === 'submitting' ? 'Subscribing…' : 'Subscribe'}

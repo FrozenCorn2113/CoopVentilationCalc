@@ -25,6 +25,8 @@ import { Card, CardContent } from '@/components/ui/card'
 // app/globals.css. The post-result surface (RelatedProducts) renders OUTSIDE
 // the card, in editorial-list form, per affiliate-surface rules.
 
+const PRODUCTS_ID = 'vents-that-fit'
+
 type PosthogLike = {
   capture: (event: string, properties?: Record<string, unknown>) => void
 }
@@ -41,6 +43,21 @@ export function Calculator({
   const [loading, setLoading] = React.useState(false)
   const [result, setResult] = React.useState<CalculatorResultData | null>(null)
   const [submittedInputs, setSubmittedInputs] = React.useState<Inputs | null>(null)
+  const resultRef = React.useRef<HTMLDivElement>(null)
+
+  // On a phone the result lands below the button, often under the fold. Bring
+  // the verdict to the top of the screen and move focus there so a screen
+  // reader announces it. Skipped when the verdict already sits high on screen.
+  React.useEffect(() => {
+    const el = resultRef.current
+    if (!result || !el) return
+    const top = el.getBoundingClientRect().top
+    if (top < 0 || top > window.innerHeight * 0.4) {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      el.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
+    }
+    el.focus({ preventScroll: true })
+  }, [result])
 
   // The post-result product panel takes 93% of this site's affiliate clicks and
   // has no denominator: pageviews are not submissions, so nothing could say
@@ -110,20 +127,23 @@ export function Calculator({
           <CalculatorInputs onSubmit={handleSubmit} disabled={loading} />
           {loading && <CalculatorLoadingState copy={loadingCopy} />}
           {result && submittedInputs && (
-            <CalculatorResult
-              verdict={result.verdict}
-              verdictLabel={result.verdictLabel}
-              verdictLabelColor={result.verdictLabelColor}
-              interpretation={result.interpretation}
-              breakdown={result.breakdown}
-              sources={sources}
-              lastReviewed={lastReviewed}
-            />
+            <div ref={resultRef} tabIndex={-1} className="scroll-mt-4 outline-none">
+              <CalculatorResult
+                verdict={result.verdict}
+                verdictLabel={result.verdictLabel}
+                verdictLabelColor={result.verdictLabelColor}
+                interpretation={result.interpretation}
+                breakdown={result.breakdown}
+                sources={sources}
+                lastReviewed={lastReviewed}
+                productsHref={showRelated ? `#${PRODUCTS_ID}` : undefined}
+              />
+            </div>
           )}
         </CardContent>
       </Card>
       {result && submittedInputs && showRelated && (
-        <RelatedProducts inputs={submittedInputs} max={3} />
+        <RelatedProducts inputs={submittedInputs} max={3} id={PRODUCTS_ID} />
       )}
     </section>
   )

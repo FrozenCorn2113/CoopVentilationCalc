@@ -115,13 +115,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       : {}
 
   return (
-    <main className="mx-auto max-w-3xl px-5 sm:px-12 py-16">
+    <main className="mx-auto max-w-3xl px-5 sm:px-12 py-10 sm:py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleGraph) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       {faqPage && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqPage) }} />
       )}
-      <Link href="/blog" className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-ink-soft)] hover:text-[var(--color-accent)]">
+      <Link href="/blog" className="-my-3 inline-flex min-h-11 items-center text-xs font-semibold uppercase tracking-[0.12em] text-[var(--color-ink-soft)] hover:text-[var(--color-accent)]">
         ← Guides
       </Link>
       <article className="mt-6">
@@ -130,14 +130,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </h1>
         <p className="mt-4 text-base text-[var(--color-ink-soft)]">{post.description}</p>
         {publishedLabel && (
-          <p className="mt-3 text-xs uppercase tracking-[0.12em] text-[var(--color-ink-soft)]">
+          <p className="mt-3 text-sm uppercase tracking-[0.1em] text-[var(--color-ink-soft)]">
             By Coop Ventilation Calculator · Updated {publishedLabel}
           </p>
         )}
         {/* After the dek/byline and before the body, so this sits above the
             post's first H2. id="calculator" is only on Calculator's root.
             Post-result products replace the generic hardware list. */}
-        <div className="mt-10 border-2 border-[var(--color-ink)] bg-[var(--color-paper-2)] px-4 py-6 sm:px-6">
+        <div className="mt-8 border-2 border-[var(--color-ink)] bg-[var(--color-paper-2)] px-3 py-5 sm:mt-10 sm:px-6 sm:py-6">
           <h2
             id="size-your-coops-ventilation"
             className="font-display text-2xl leading-tight tracking-[-0.02em] text-[var(--color-ink)] sm:text-3xl"
@@ -146,7 +146,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </h2>
           <Calculator showRelated={true} className="mt-5" />
         </div>
-        <div className="mt-10 prose-styled space-y-5 text-[17px] leading-[1.65] text-[var(--color-ink)] [&_h2]:font-display [&_h2]:text-2xl [&_h2]:sm:text-3xl [&_h2]:mt-10 [&_h2]:mb-3 [&_h3]:font-display [&_h3]:text-xl [&_h3]:mt-8 [&_h3]:mb-2 [&_a]:text-[var(--color-accent)] [&_a]:underline [&_strong]:text-[var(--color-ink)] [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-1 [&_code]:bg-[var(--color-paper-warm)] [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-[15px] [&_blockquote]:border-l-4 [&_blockquote]:border-[var(--color-accent)] [&_blockquote]:pl-4 [&_blockquote]:italic [&_th]:border-b-2 [&_th]:border-[var(--color-ink)] [&_th]:px-3 [&_th]:py-2 [&_th]:text-left [&_th]:font-semibold [&_td]:border-b [&_td]:border-[var(--color-line)] [&_td]:px-3 [&_td]:py-2 [&_td]:align-top">
+        <div className="mt-10 prose-styled space-y-5 text-[17px] leading-[1.65] text-[var(--color-ink)] [&_h2]:font-display [&_h2]:text-2xl [&_h2]:sm:text-3xl [&_h2]:mt-10 [&_h2]:mb-3 [&_h3]:font-display [&_h3]:text-xl [&_h3]:mt-8 [&_h3]:mb-2 [&_a]:text-[var(--color-accent)] [&_a]:underline [&_strong]:text-[var(--color-ink)] [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1 [&_li>a[href^='#']:only-child]:inline-block [&_li>a[href^='#']:only-child]:py-2.5 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-1 [&_code]:bg-[var(--color-paper-warm)] [&_code]:px-1.5 [&_code]:py-0.5 [&_code]:rounded [&_code]:text-[15px] [&_blockquote]:border-l-4 [&_blockquote]:border-[var(--color-accent)] [&_blockquote]:pl-4 [&_blockquote]:italic [&_th]:border-b-2 [&_th]:border-[var(--color-ink)] [&_th]:px-3 [&_th]:py-2 [&_th]:text-left [&_th]:font-semibold [&_td]:border-b [&_td]:border-[var(--color-line)] [&_td]:px-3 [&_td]:py-2 [&_td]:align-top">
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
             components={{
@@ -157,11 +157,14 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               h1: ({ node: _node, ...props }) => <h2 {...props} />,
               ...anchorHeadings,
               // Markdown tables arrive unstyled, so cells butt against each
-              // other and column labels read as one run-on word. The min-width
-              // keeps them legible on a phone by scrolling rather than crushing.
+              // other and column labels read as one run-on word. On a phone the
+              // table takes its natural width: value cells stay on one line
+              // ("259 sq in", not "259 sq / in"), the first column wraps, and a
+              // table wider than the screen scrolls inside its own box with a
+              // shadow at the edge that still has columns hidden behind it.
               table: ({ node: _node, ...props }) => (
-                <div className="overflow-x-auto">
-                  <table className="w-full min-w-[32rem] border-collapse text-[15px]" {...props} />
+                <div className="table-scroll -mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0" tabIndex={0} role="region" aria-label="Table">
+                  <table className="w-full border-collapse text-[15px] [&_td:not(:first-child)]:whitespace-nowrap [&_th:not(:first-child)]:whitespace-nowrap [&_td:first-child]:min-w-[8.5rem]" {...props} />
                 </div>
               ),
               // This guide's opening callout is a blockquote. The shared prose

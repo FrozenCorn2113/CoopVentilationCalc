@@ -41,7 +41,7 @@ const blogGraph = { '@context': 'https://schema.org', '@graph': [organizationNod
 
 export default function BlogIndex() {
   return (
-    <main className="mx-auto max-w-3xl px-5 sm:px-12 py-16">
+    <main className="mx-auto max-w-3xl px-5 sm:px-12 py-10 sm:py-16">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogGraph) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(blogBreadcrumb) }} />
       <h1 className="font-display text-5xl sm:text-6xl leading-[0.95] tracking-[-0.02em] text-[var(--color-ink)]">
