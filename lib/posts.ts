@@ -1052,102 +1052,77 @@ Raise airflow by about half and add roughly 25 percent more vent area until the 
     description:
       'The right coop floor controls moisture, ammonia, and cleaning time. Here is how the common materials compare so you can match one to your climate.',
     publishedAt: '2026-06-02',
-    body: `# Best Chicken Coop Flooring Materials Compared
+    dateModified: '2026-12-30',
+    body: `**For a permanent coop, the best floor is concrete covered with a thick layer of dry bedding. It doesn't rot, it keeps digging animals and rodents out, and its surface makes manure removal easier. A sealed wooden floor raised at least a foot off the ground is the cheaper option that still works. A bare dirt floor is the one to avoid, because it stays damp, and damp litter is where coop ammonia starts.**
 
-The best chicken coop flooring depends on your climate and how often you want to clean. Concrete beats every other option for predator resistance and easy washing. Hardware cloth on a raised floor dries fast and keeps droppings away from birds. Dirt works in dry climates with good drainage. Wood is common but rots. Each material handles moisture and ammonia differently, and that difference is what matters most day to day.
+You lift the bedding by the waterer and the floor under it is dark and wet, and it smells sharp. What the floor is made of has a lot to do with how often that happens, so here is what each common material does with water and ammonia.
 
-## Why Flooring Matters for Moisture and Ammonia
+In this article
+- [Why does the coop floor matter for moisture and ammonia?](#why-does-the-coop-floor-matter-for-moisture-and-ammonia)
+- [Is concrete the best chicken coop floor?](#is-concrete-the-best-chicken-coop-floor)
+- [Is a wood or plywood coop floor a good choice?](#is-a-wood-or-plywood-coop-floor-a-good-choice)
+- [Can you put vinyl or linoleum on a coop floor?](#can-you-put-vinyl-or-linoleum-on-a-coop-floor)
+- [Is a dirt floor OK for a chicken coop?](#is-a-dirt-floor-ok-for-a-chicken-coop)
+- [Should a chicken coop have a wire or hardware cloth floor?](#should-a-chicken-coop-have-a-wire-or-hardware-cloth-floor)
+- [How do the coop floor options compare?](#how-do-the-coop-floor-options-compare)
+- [Which coop floor should you choose?](#which-coop-floor-should-you-choose)
 
-Moisture is the root cause of most coop problems. Wet litter produces ammonia. Ammonia at sustained levels above 25 ppm damages chicken respiratory tissue, reduces feed conversion, and increases disease susceptibility. [Penn State Extension](https://extension.psu.edu/poultry) identifies litter moisture as the primary driver of ammonia production in poultry housing.
+## Why does the coop floor matter for moisture and ammonia?
 
-Your floor material does not control ammonia on its own. Ventilation and litter management do most of that work. But a floor that holds moisture against the litter creates a problem your ventilation has to fight constantly. A floor that drains or stays dry makes the same ventilation rate more effective.
+Your birds touch the floor more than any other part of the coop. University of Kentucky's AEN-167 points out that most coop designs "focus on the walls and roof," yet "the floor is the only part of a house with which poultry are in contact all the time" ([UK AEN-167](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/AEN167.pdf)).
 
-## Concrete
+Water is the link to ammonia. A University of Georgia Extension tip names "1) manure, 2) heat, 3) moisture" as the three things behind ammonia, says "the biggest problem for poultry owners is moisture," and warns that "if wet litter is present then ammonia issues are sure to be around the corner." It adds that "ammonia should not exceed 25 ppm in coops" ([UGA Extension](https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/making-sure-ammonia-levels-do-not-harm-flock-nov-03.pdf)).
 
-Concrete is the most durable flooring option for a backyard coop. It does not rot, cannot be dug through by predators, and cleans with a hose and stiff brush. After a full litter cleanout, you can wash and disinfect the surface completely before adding fresh bedding. That clean-slate reset is not possible on dirt or wood.
+The floor can add to that load from below. University of Illinois Circular 337 (1929) asked that "the floor be made of such materials and be so constructed that no additional floor moisture will accumulate thru absorption from the ground below" ([Illinois Circular 337](https://www.ideals.illinois.edu/items/30741/bitstreams/102220/data.pdf)). If you want the vent area for your own coop, enter your flock size, floor area and climate in the [coop ventilation calculator](https://coopventilationcalc.com/).
 
-The downside is cold. Concrete is a thermal mass that pulls heat from the coop floor in winter. Chickens that roost on the floor or spend time near the ground lose more body heat in a concrete-floored coop than in one with an insulated wood or dirt floor. The fix is a thick bedding layer, at least 4 to 6 inches of pine shavings, which breaks the cold contact between birds and concrete.
+## Is concrete the best chicken coop floor?
 
-Concrete also requires a floor drain or a slope toward a drain point if you plan to hose it down. A flat slab traps wash water and leaves you with a wet floor, which defeats the purpose.
+For a coop that stays in one place, it's the strongest choice. The MSD Veterinary Manual calls concrete "the best option for permanent coops, because it is easy to clean, impervious to vermin, and a good barrier to predators" ([MSD Veterinary Manual](https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/management-of-backyard-poultry)). AEN-167 agrees that "a concrete floor will not rot" and "facilitates manure removal," and Colorado State Extension lists concrete as "easier to disinfect" than wood or dirt ([CSU Extension, Boulder County](https://boulder.extension.colostate.edu/wp-content/uploads/sites/7/2020/04/Poultry-brochure-2020.pdf)). Virginia Cooperative Extension suggests that for a new build you "consider laying a concrete floor, and start the wall with one or two concrete blocks," because "this prevents rodents, snakes, and predators from digging under the walls and the floors" ([Virginia Extension 2902-1092](https://www.pubs.ext.vt.edu/2902/2902-1092/2902-1092.html)).
 
-For small backyard coops, a 4-inch slab with coarse aggregate finish works well. Smooth concrete becomes slippery when wet. Textured surfaces give birds traction.
+The trade-offs are cost and comfort. The MSD manual says concrete "is the most expensive flooring material and takes the most effort to maintain." AEN-167 says impervious floors "require bedding in order to provide physical and thermal comfort for the birds," and Virginia Tech lists concrete floors among the surfaces where bumblefoot "can also be a problem" ([VT APSC-193](https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/APSC/apsc-193/APSC-193%20.pdf)). So never leave birds on bare slab. If you plan to hose it out, Virginia Extension says "slightly sloping the floor toward the door can help prevent puddling." A flat slab that holds wash water just trades one wet floor for another.
 
-## Hardware Cloth on a Raised Frame
+## Is a wood or plywood coop floor a good choice?
 
-A raised coop with hardware cloth flooring eliminates litter entirely for the birds' living area. Droppings fall through the mesh to the ground below. The coop floor stays dry. Cleaning means raking or removing the material underneath.
+Yes, as long as it's sealed and off the ground. AEN-167 lists wood and concrete as "impervious surfaces that have been used successfully on poultry operations" and says "a sealed wooden floor is economical, but it needs to be elevated off the ground by at least a foot to avoid rot." Oregon State likewise says to raise the coop at least 1 foot and "use secure flooring such as a concrete slab or solid wood" ([OSU EC 1644](https://extension.oregonstate.edu/catalog/ec-1644-living-land-backyard-chicken-coop-design)). University of Connecticut's poultry specialist adds that keeping the floor off the ground "helps prevent rot and moisture in the coop," and suggests two layers of 3/4-inch CDX plywood with 1/4- or 1/8-inch galvanized wire mesh between them so animals can't chew through ([UConn, Darre](https://animalscience.cahnr.uconn.edu/wp-content/uploads/sites/3396/2022/06/articlesByFaculty_2_80615730.pdf)).
 
-This approach works well in warm climates. In climates with freezing temperatures, cold air moving through the mesh floor chills the coop from below and raises the heating load significantly. A raised hardware cloth floor in a Minnesota winter is a design that works against the birds.
+Bare wood is harder to keep clean, and the MSD manual says it "is also very hard to disinfect, because it is not impervious to urine and feces." Sources differ on pressure-treated lumber. The MSD manual says floor wood "should not be treated," while UC Davis Cooperative Extension mentions "leaching copper and other substances into soil" and says it is "unknown if this affects flock/eggs." The careful choice is untreated wood wherever your hens stand.
 
-Use 1/2-inch hardware cloth, not chicken wire. Chicken wire has openings large enough for rats and weasels to access the coop from below. [University of California Agriculture and Natural Resources](https://www.canr.msu.edu/news/protecting_backyard_poultry_from_predators) notes that hardware cloth is the correct exclusion material for small-predator protection. The wire gauge matters too: 19-gauge minimum for floors that get regular bird traffic.
+## Can you put vinyl or linoleum on a coop floor?
 
-The frame supporting the hardware cloth needs to be rigid. Sagging mesh creates pressure points on bird feet and can cause bumblefoot, a staph infection that starts as a small wound on the footpad and progresses to a serious systemic infection if untreated.
+None of the extension sources cited here tests vinyl or linoleum in a coop, so treat this as a way to meet AEN-167's checklist rather than a proven method. A sheet covering is one way to get the "sealed wooden floor" AEN-167 describes and a surface that is "impervious and readily cleaned." Fasten every edge down, because the same checklist rules out "sharp, exposed, or protruding edges." Keep bedding on top.
 
-## Dirt
+## Is a dirt floor OK for a chicken coop?
 
-A packed dirt floor is the simplest option and works well in dry climates. Dirt is free, comfortable for birds, and naturally hosts the microbes that help break down litter in a deep litter system.
+It's cheap, but it's the weakest choice for moisture. AEN-167 quotes the saying "if you want something dirt cheap, then build it out of dirt," then says an earthen floor "is not a suitable flooring material, especially for manure handling." It adds that "earthen floors also drain poorly, and they eventually subside into a muddy puddle." UC ANR veterinarian Maurice Pitesky notes that "it is impossible to disinfect dirt or other organic material" ([UC ANR, Pitesky](https://www.ucanr.edu/sites/default/files/2020-09/336237.pdf)).
 
-The problems start with moisture and predators. Dirt floors in wet climates become mud. Mud mixes with litter, raises moisture levels, and accelerates ammonia production. A coop sited on a slope or with good drainage around the perimeter can manage this. A low-lying coop with poor drainage cannot.
+If you already have dirt, work on drainage first. Virginia Extension says to "place the coop on high, well-drained areas," which "prevents prolonged dampness and water saturation of the floor of the coop." For a bedded coop, University of Minnesota Extension suggests "a 6- to 8-inch kickboard around the doorway" to keep bedding from spilling out ([UMN Extension](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/caring-for-chickens-in-cold-weather)). To block digging from outside, see [predator-proofing your coop and run](/blog/predator-proofing-coop-run).
 
-Predators dig. Rats tunnel under dirt floors to access feed and eggs. Foxes and raccoons can dig through a dirt floor entry point from the outside. If your area has active predator pressure, a dirt floor requires a hardware cloth apron buried 12 inches down and extending 12 inches outward at the base of all walls.
+## Should a chicken coop have a wire or hardware cloth floor?
 
-Dirt floors in humid climates also make biosecurity harder. You cannot fully disinfect dirt. After a disease outbreak, replacing contaminated dirt adds significant labor and cost.
+A raised mesh floor can work, with a few conditions. AEN-167 calls "an elevated perforated flooring system, which does not require litter" a "proven alternative," but adds that "perforated floors need to have a cleanable surface beneath them, like a dropping pit." UC Davis Cooperative Extension calls the choice between mesh and solid floors "all tradeoffs of weight vs. ease of cleaning vs. protection," and says mesh openings on a coop that sits on the ground "should not exceed ½”" ([UC Davis, Kelman](https://www.ucanr.edu/sites/default/files/2019-04/301671.pdf)).
 
-## Plywood and Wood
+Pitesky suggests "changing from wire- to solid-flooring" because "chickens can catch their toenails in wire floors," and UConn's bumblefoot fact sheet lists "wire floor" among the injuries that let staph bacteria in ([UConn/UNH bumblefoot](https://animalscience.cahnr.uconn.edu/wp-content/uploads/sites/3396/2022/06/articlesByFaculty_2_1466903549.pdf)). If you use mesh anywhere, make it hardware cloth. Utah State University Extension says "chicken wire should only be used to keep chickens in, not to keep predators out," and recommends hardware cloth "that is one-fourth to one-half inch" ([USU Extension](https://extension.usu.edu/news_sections/agriculture_and_natural_resources/rodent-chicken)). For more on that, see [keeping mice and rats out](/blog/rodent-control-chicken-coop).
 
-Most prefabricated coops and many DIY builds use plywood or tongue-and-groove pine boards for the floor. Wood is inexpensive, warm, and easy to cut to size. It is also the material that fails fastest in a coop environment.
+## How do the coop floor options compare?
 
-Chicken manure is high in nitrogen and moisture. Wood absorbs both. A wood floor without a moisture barrier under the litter typically shows rot at the corners and low spots within two to four years in wet climates. Once rot starts, the floor softens, develops gaps, and becomes impossible to clean completely.
+| Floor | Moisture | Cleaning | Rodents and diggers | Cost |
+|---|---|---|---|---|
+| Concrete + bedding | Won't rot; slope it to drain | Easier to disinfect than wood or dirt | Blocks digging | Most expensive |
+| Sealed wood, raised 1 ft+ | Rots if left on the ground | Harder to disinfect bare | Add wire mesh between layers | Economical |
+| Dirt | Drains poorly, turns to mud | Can't be disinfected | Diggers get under | Cheapest |
+| Raised mesh | No litter needed | Needs a cleanable surface below | Hardware cloth only, openings no more than ½ inch | Varies |
 
-If you use a wood floor, two practices extend its life. First, add a linoleum or vinyl sheet over the wood surface. The vinyl creates a moisture barrier between the litter and the wood and wipes clean. Replace the vinyl when it cracks, rather than letting moisture through to the wood underneath. Second, keep litter depth at 4 inches or more. Thin litter on a wood floor lets manure contact the wood directly.
+## Which coop floor should you choose?
 
-Pressure-treated lumber contains compounds that resist rot but should not contact poultry directly. Use untreated pine or fir for the floor surface if birds have access to it, and pressure-treated only for the structural framing.
+If you're building a permanent coop, pour a sloped concrete floor, start the walls on block, and cover it with deep bedding. AEN-167 calls pine shavings "probably the most common bedding material" and warns that "cedar wood shavings should not be used." Minnesota's deep-bedding version uses "4 to 6 inches of straw or shavings." Sand is a bedding too, not a floor, and AEN-167 notes that "in wintertime, sand will pull heat from the birds" (more in [sand vs pine shavings](/blog/sand-vs-shavings-coop-bedding)).
 
-## Rubber Mats
+If concrete isn't practical, build a sealed wooden floor at least a foot off the ground and keep it bedded. If you're stuck with dirt, fix the drainage first. Whatever floor you pick, a [dropping board](/blog/droppings-board-guide) takes the overnight manure off it, and the [deep litter method](/blog/deep-litter-method) covers how to manage bedding on a solid floor. If the corners still smell sharp, work through [ammonia and moisture](/blog/ammonia-and-moisture).
 
-Rubber stable mats are sometimes used in coop runs or as an overlay on concrete. They cushion the surface, reduce slip, and provide some insulation from cold concrete. They are not a standalone flooring choice for the main coop floor.
+## Check your airflow next
 
-Rubber mats trap moisture underneath them. Unless lifted regularly and allowed to dry, the mat-to-concrete or mat-to-wood interface stays wet and develops mold. In a full-litter coop, mats under the bedding make the moisture problem worse, not better.
+A good floor keeps ground water out, and the vents handle the moisture your flock adds. The [coop ventilation calculator](https://coopventilationcalc.com/) takes your flock size, floor area and climate and gives you the total vent area and the low/high split for your coop.
 
-They work best in the coop run where you want to reduce mud at a high-traffic entry point, and where they can be pulled up, hosed off, and dried periodically.
-
-## Comparing the Options
-
-| Material | Moisture handling | Predator resistance | Winter warmth | Cleanability | Cost |
-|---|---|---|---|---|---|
-| Concrete | Good (drains, hose-down) | Excellent | Poor (cold) | Excellent | Moderate |
-| Hardware cloth (raised) | Excellent (drips through) | Good | Poor in cold climates | Good | Low to moderate |
-| Dirt | Poor in wet climates | Poor (digging) | Good | Poor | Free |
-| Plywood / wood | Poor (absorbs) | Moderate | Good | Fair (rots) | Low |
-| Vinyl over wood | Good (barrier) | Moderate | Good | Good | Low |
-
-## Choosing Based on Your Situation
-
-Cold climate, small flock: Concrete slab with thick pine shavings bedding. The shavings insulate the floor surface and the concrete handles cleaning and predator exclusion.
-
-Warm or arid climate: Hardware cloth raised floor or packed dirt. Both keep the coop dry without needing active litter management.
-
-Humid climate, larger flock: Concrete with a floor drain. Higher bird density means more moisture output. The ability to fully clean and disinfect matters more than floor warmth.
-
-Existing wood floor: Add a vinyl sheet overlay. It extends the floor life and reduces moisture absorption without rebuilding.
-
----
-
-## FAQ
-
-**What is the easiest chicken coop floor to clean?**
-Concrete with a drain point. A hose, a stiff brush, and a diluted disinfectant solution clean it completely in under 20 minutes. Dirt and wood cannot be fully cleaned the same way.
-
-**Is sand a good chicken coop flooring material?**
-Sand is a bedding material, not a flooring material. Coarse builder's sand placed over a solid floor drains well and is easy to scoop daily. It does not replace the floor itself. Sand over dirt compacts over time and loses drainage. Sand over concrete or vinyl works well for flocks that prefer to scratch.
-
-**Do chickens need a heated floor?**
-No. Chickens regulate body heat through roosting together and their own insulating feathers. What they need is a floor that does not actively pull heat away from them. Thick bedding over cold concrete solves this. Supplemental floor heat is not required for cold-hardy breeds in most North American climates.
-
-**How do I stop a dirt floor coop from flooding?**
-Grade the soil so water drains away from the coop on all sides. A 2-percent slope (1/4 inch per foot) moves surface water away effectively. Inside, raise the bedding level with a wood threshold at the door to keep litter from washing out when it rains. If water infiltrates from below, a layer of coarse gravel under the coop before laying dirt can improve drainage.
-
-**Can I put linoleum in a chicken coop?**
-Yes. Sheet vinyl or peel-and-stick vinyl tiles over a plywood floor extend floor life significantly and clean easily. Secure the edges so birds cannot get under a lifted edge and tear it. Avoid adhesives that off-gas strongly; let any adhesive cure with ventilation open before reintroducing birds.
+*Sources: University of Kentucky AEN-167; University of Georgia Extension backyard flock tip (Nov 2003); University of Minnesota Extension (reviewed 2026); University of Illinois Circular 337 (1929); MSD Veterinary Manual; Colorado State University Extension (Boulder County); Virginia Cooperative Extension 2902-1092 and APSC-193; Oregon State University Extension EC 1644; University of Connecticut (Darre; Savage/Darre); UC Davis Cooperative Extension (Kelman); UC ANR (Pitesky); Utah State University Extension.*
 `,
   },
 

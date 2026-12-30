@@ -99,7 +99,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     return seen === 0 ? base : `${base}-${seen}`
   }
   const anchorHeadings =
-    post.slug === 'droppings-board-guide'
+    post.slug === 'droppings-board-guide' || post.slug === 'coop-flooring-options'
       ? {
           h2: ({ node: _node, children, ...props }: { node?: unknown; children?: ReactNode }) => (
             <h2 id={headingId(children)} {...props} className="scroll-mt-24">
